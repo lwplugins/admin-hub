@@ -11,7 +11,7 @@
 		"i18n": "wp i18n make-pot . languages/lw-admin-hub.pot --slug=lw-admin-hub --domain=lw-admin-hub --include=php,build --headers='{\"Project-Id-Version\":\"LW Admin Hub\",\"Last-Translator\":\"LW Plugins <info@lwplugins.com>\",\"Report-Msgid-Bugs-To\":\"https://github.com/lwplugins/admin-hub/issues\",\"Language-Team\":\"LW Plugins <info@lwplugins.com>\"}' && msgmerge --quiet --update --backup=none --no-fuzzy-matching languages/lw-admin-hub-hu_HU.po languages/lw-admin-hub.pot"
 	},
 	"devDependencies": {
-		"@wordpress/scripts": "^36.0.0"
+		"@wordpress/scripts": "^37.3.0"
 	},
 	"dependencies": {
 		"@wordpress/api-fetch": "^7.56.0",

@@ -78,6 +78,15 @@ final class RegistryFallback {
 				'github'        => 'https://github.com/lwplugins/lw-lms',
 				'status'        => 'beta',
 			),
+			'lw-migration'    => array(
+				'name'          => 'LW Migration',
+				'description'   => __( 'Backup, restore and migration, compatible with .wpress archives.', 'lw-admin-hub' ),
+				'icon_color'    => '#0e7490',
+				'constant'      => 'LW_MIGRATION_VERSION',
+				'settings_page' => 'lw-migration',
+				'github'        => 'https://github.com/lwplugins/lw-migration',
+				'status'        => 'stable',
+			),
 			'lw-pixel'        => array(
 				'name'          => 'LW Pixel',
 				'description'   => __( 'Tracking pixels: Meta, GA4, Ads, GTM, TikTok, Pinterest, Bing, Reddit, Snapchat, X.', 'lw-admin-hub' ),

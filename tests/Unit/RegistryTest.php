@@ -116,10 +116,11 @@ final class RegistryTest extends MonkeyTestCase {
 	public function test_bundled_fallback_leaves_out_unlisted_plugins(): void {
 		$slugs = array_keys( RegistryFallback::get() );
 
-		$this->assertCount( 12, $slugs );
+		$this->assertCount( 13, $slugs );
 		$this->assertNotContains( 'lw-memberships', $slugs );
 		$this->assertNotContains( 'lw-slider', $slugs );
 		$this->assertContains( 'lw-scan', $slugs );
+		$this->assertContains( 'lw-migration', $slugs );
 		foreach ( RegistryFallback::get() as $slug => $entry ) {
 			$this->assertFileExists( dirname( __DIR__, 2 ) . '/icons/' . $slug . '.svg' );
 			$this->assertMatchesRegularExpression( '/^LW_[A-Z_]+_VERSION$/', $entry['constant'] );

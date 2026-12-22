@@ -1,3 +1,4 @@
+/* eslint-disable @wordpress/i18n-plural-placeholder -- The number is rendered in its own <b> next to the word. */
 /**
  * WordPress dependencies
  */
